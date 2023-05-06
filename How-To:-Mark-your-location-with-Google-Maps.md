@@ -11,4 +11,4 @@ Inside Settings, left-click a place icon in the middle-left of the Settings skin
 
 Once the Latitude and Longitude codes are, left-click "Apply Changes" to refresh the weather skin.
 
-![Sample video](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/2023-05-06%2014-01-05-1.m4v)
+![Sample video](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/2023-05-06%2014-01-05-1(1).mp4)
