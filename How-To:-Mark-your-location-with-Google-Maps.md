@@ -1,10 +1,12 @@
 This page is a different code from the previous version because the Daily Forecast skin won't work adequately.
 
-To do this, left-click the "Open Google Maps." Next, left-click the "Show Your Location" (AKA a target icon) button at the bottom right corner of the map.
+To do this, go to [Google Maps](https://google.com/maps) website or left-click "Open Google Maps" on the Coordinates page.
+
+Next, left-click the "Show Your Location" (AKA a target icon) button at the bottom right corner of the map.
 
 ![Sample 1](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(151).png)
 
-You must require a location as permission to track your location.
+You must allow location as permission to track your location.
 
 ![Sample 2](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(152).png)
 
