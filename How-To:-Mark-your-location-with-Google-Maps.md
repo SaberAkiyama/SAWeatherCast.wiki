@@ -1,14 +1,31 @@
 This page is a different code from the previous version because the Daily Forecast skin won't work adequately.
 
-To do this, left-click the "Open Google Maps." Next, left-click the "Show Your Location" (AKA a target icon) button at the bottom right corner of the map. You must require a location as permission to track your location. Then, highlight the 'at sign' symbol "@" to the 'period' symbol in the URL address.
+To do this, left-click the "Open Google Maps." Next, left-click the "Show Your Location" (AKA a target icon) button at the bottom right corner of the map.
 
-However, you need to separate the location coordinate. On the 'at sign' symbol is the Latitude, and after the 'period,' symbol is the Longitude.
+![Sample 1](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(151).png)
+
+You must require a location as permission to track your location.
+
+![Sample 2](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(152).png)
+
+Then, highlight the 'at sign' symbol "@" to the 'period' symbol in the URL address.
+
+However, to separate the location coordinate. On the 'at sign' symbol is the Latitude (red box), and before the 'period' symbol is the Longitude (green box).
+
+![Sample 3](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(1531).png)
 
 First, highlight the latitude code, right-click them, and left-click "Copy."
 
 Next, right-click on the current weather skin, hover "Custom skin actions," and left-click "Open Settings panel."
-Inside Settings, left-click a place icon in the middle-left of the Settings skin, left-click the number of the Latitude code, right-click it, left-click "Paste" or the "Ctrl + V" button, and press the "Enter" button. Same thing as the Longitude coordinate code.
 
-Once the Latitude and Longitude codes are, left-click "Apply Changes" to refresh the weather skin.
+![Sample 4](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(154).png)
 
-![Sample video](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/2023-05-06%2014-01-05-1(1).mp4)
+Inside Settings, left-click a place icon in the middle left of the setting skin.
+
+![Sample 5](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%202023-05-10%20105806(1).png)
+
+Next, left-click the number of the Latitude code (red box), right-click it, left-click "Paste" or the "Ctrl + V" button, and press the "Enter" button, the same thing as the Longitude coordinate code.
+
+Once the Latitude and Longitude codes are, left-click "Apply Changes" (green box) to refresh the weather skin.
+
+![Sample 6](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%202023-05-10%20110915(1).png)
