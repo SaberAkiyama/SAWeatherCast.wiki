@@ -12,7 +12,7 @@ You must allow location as permission to track your location.
 
 Then, highlight the 'at sign' symbol "@" to the 'period' symbol in the URL address.
 
-However, to separate the location coordinate. On the 'at sign' symbol is the Latitude (red box), and before the 'period' symbol is the Longitude (green box).
+On the 'at sign' symbol is the Latitude (red box), and before the 'period' symbol is the Longitude (green box).
 
 ![Sample 3](https://github.com/SaberAkiyama/SAWeatherCast/blob/master/GitHub_Resources/Screenshot%20(1531).png)
 
